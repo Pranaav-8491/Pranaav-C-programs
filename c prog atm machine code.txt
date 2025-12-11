@@ -1,0 +1,42 @@
+#include <stdio.h>
+
+int main() {
+    void withdrawMoney() {
+    printf("Welcome to DDFC Bank! You have selected to withdraw money.\n");
+    // Add code here to withdraw money
+}
+
+void miniStatement() {
+    printf("Welcome to DDFC Bank! You have selected to view mini statement.\n");
+    // Add code here to display mini statement
+}
+
+void changePassword() {
+    printf("Welcome to DDFC Bank! You have selected to change password.\n");
+    // Add code here to change password
+}
+
+int main() {
+    int choice;
+
+    printf("Welcome to DDFC Bank!\n");
+    printf("1. Withdraw Money\n");
+    printf("2. Mini Statement\n");
+    printf("3. Change Password\n");
+    printf("Enter your choice: ");
+    scanf("%d", &choice);
+
+    switch(choice) {
+        case 1:
+            withdrawMoney();
+            break;
+        case 2:
+            miniStatement();
+            break;
+        case 3:
+            changePassword();
+            break;
+        default:
+            printf("Invalid choice. Please try again.\n");
+       return 0;
+}
